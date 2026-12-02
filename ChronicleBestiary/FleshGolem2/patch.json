@@ -1,0 +1,17 @@
+{
+    "version": "1.0",
+    "files": [
+{"file": "fleshgolem2.m2", "id": 1598184},
+{"file": "fleshgolem200.skin", "id": 1598200},
+{"file": "fleshgolem201.skin", "id": 1598201},
+{"file": "fleshgolem2_blueskin.blp", "id": 1598203},
+{"file": "fleshgolem2_greenskin.blp", "id": 1598204},
+{"file": "fleshgolem2_lod01.skin", "id": 3463343},
+{"file": "fleshgolem2_lod02.skin", "id": 3463348},
+{"file": "fleshgolem2_lod03.skin", "id": 3463354},
+{"file": "fleshgolem2_original.blp", "id": 1598205},
+{"file": "fleshgolem2_ornageskin.blp", "id": 1598206},
+{"file": "fleshgolem2_purpleskin.blp", "id": 1598207},
+{"file": "fleshgolem2_yellowskin.blp", "id": 1598210}
+    ]
+}
